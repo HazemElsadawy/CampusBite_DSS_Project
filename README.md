@@ -6,7 +6,7 @@
 
 **Smarter Decisions. Better Dining Experience.**
 
-<img src="assets/CampusBite.png" alt="CampusBite DSS Dashboard" width="100%">
+<img src="CampusBite.png" alt="CampusBite DSS Dashboard" width="100%">
 
 <br>
 
